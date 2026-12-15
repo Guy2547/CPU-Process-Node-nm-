@@ -1,0 +1,43 @@
+foundry,node_label,first_volume_year,status,density_mtr_mm2,note
+Intel,1000nm,1989,actual,,i486 era
+Intel,800nm,1993,actual,,Pentium
+Intel,600nm,1994,actual,,
+Intel,350nm,1995,actual,,
+Intel,250nm,1997,actual,,
+Intel,180nm,1999,actual,,
+Intel,130nm,2001,actual,,
+Intel,90nm,2004,actual,,
+Intel,65nm,2006,actual,,
+Intel,45nm,2008,actual,,High-k metal gate
+Intel,32nm,2010,actual,,
+Intel,22nm,2012,actual,15.3,First FinFET (Tri-gate)
+Intel,14nm,2014,actual,37.5,
+Intel,10nm,2018,actual,100.8,Limited volume (Cannon Lake)
+Intel,Intel 7,2021,actual,,Renamed 10nm ESF
+Intel,Intel 4,2023,actual,,EUV
+Intel,Intel 3,2024,actual,,
+Intel,18A,2025,actual,238,GAA (RibbonFET) + backside power (PowerVia)
+Intel,14A,2028,planned,,Roadmap
+TSMC,180nm,1999,actual,,
+TSMC,130nm,2001,actual,,
+TSMC,90nm,2004,actual,,
+TSMC,65nm,2006,actual,,
+TSMC,40nm,2008,actual,,
+TSMC,28nm,2011,actual,,
+TSMC,20nm,2014,actual,,
+TSMC,16nm,2015,actual,28.9,FinFET
+TSMC,10nm,2017,actual,48.1,
+TSMC,7nm,2018,actual,91.2,
+TSMC,5nm,2020,actual,171.3,EUV
+TSMC,3nm,2022,actual,,
+TSMC,2nm,2025,actual,313,GAA nanosheet (N2)
+TSMC,A16,2026,planned,,Backside power (Super Power Rail); expected Q4 2026
+TSMC,A14,2028,planned,,Roadmap
+Samsung,28nm,2012,actual,,
+Samsung,14nm,2015,actual,32.9,
+Samsung,10nm,2016,actual,51.8,
+Samsung,7nm,2019,actual,95.1,EUV
+Samsung,5nm,2020,actual,126.9,
+Samsung,3nm,2022,actual,,First GAA in volume
+Samsung,2nm,2025,actual,231,SF2
+Samsung,1.4nm,2027,planned,,SF1.4 roadmap

@@ -1,0 +1,18 @@
+cpu,vendor,year,transistors,note
+Intel 4004,Intel,1971,2300,
+Intel 8086,Intel,1978,29000,
+Intel 80286,Intel,1982,134000,
+Intel 80386,Intel,1985,275000,
+Intel 80486,Intel,1989,1200000,
+Intel Pentium,Intel,1993,3100000,
+Intel Pentium II,Intel,1997,7500000,
+Intel Pentium 4 (Willamette),Intel,2000,42000000,
+Intel Core 2 Duo (Conroe),Intel,2006,291000000,
+Intel Core i7 (Nehalem),Intel,2008,731000000,
+Intel Core i7 (Sandy Bridge),Intel,2011,1160000000,
+Apple A14,Apple,2020,11800000000,5nm
+Apple M1,Apple,2020,16000000000,5nm
+Apple M2,Apple,2022,20000000000,5nm
+Apple M1 Ultra,Apple,2022,114000000000,5nm two dies
+Apple M3,Apple,2023,25000000000,3nm
+Apple M4,Apple,2024,28000000000,3nm
